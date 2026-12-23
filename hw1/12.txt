@@ -1,0 +1,21 @@
+{
+  "repo" : "myapp-local",
+  "path" : "/myapp/1.0.0/myapp-1.0.0.tar.gz",
+  "created" : "2026-12-22T07:02:32.537Z",
+  "createdBy" : "admin",
+  "lastModified" : "2026-12-22T07:11:28.204Z",
+  "modifiedBy" : "admin",
+  "lastUpdated" : "2026-12-22T07:11:28.263Z",
+  "downloadUri" : "http://127.0.0.1:8082/artifactory/myapp-local/myapp/1.0.0/myapp-1.0.0.tar.gz",
+  "mimeType" : "application/x-gzip",
+  "size" : "410",
+  "checksums" : {
+    "sha1" : "b8a972a6efa690c22ffd79ff27b72c978c9f0409",
+    "md5" : "2905e1b13ff2a619048751538a8f177e",
+    "sha256" : "24ea478fe942869897a60c715194256f26bdae386191c1b366ee97fd5f051244"
+  },
+  "originalChecksums" : {
+    "sha256" : "24ea478fe942869897a60c715194256f26bdae386191c1b366ee97fd5f051244"
+  },
+  "uri" : "http://127.0.0.1:8082/artifactory/api/storage/myapp-local/myapp/1.0.0/myapp-1.0.0.tar.gz"
+}

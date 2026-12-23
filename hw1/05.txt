@@ -1,0 +1,37 @@
+[ {
+  "key" : "example-repo-local",
+  "description" : "Example artifactory repository",
+  "type" : "LOCAL",
+  "url" : "http://127.0.0.1:8082/artifactory/example-repo-local",
+  "packageType" : "Generic"
+}, {
+  "key" : "myapp-dev-local",
+  "description" : "",
+  "type" : "LOCAL",
+  "url" : "http://127.0.0.1:8082/artifactory/myapp-dev-local",
+  "packageType" : "Generic"
+}, {
+  "key" : "myapp-local",
+  "description" : "",
+  "type" : "LOCAL",
+  "url" : "http://127.0.0.1:8082/artifactory/myapp-local",
+  "packageType" : "Generic"
+}, {
+  "key" : "myapp-prod-local",
+  "description" : "",
+  "type" : "LOCAL",
+  "url" : "http://127.0.0.1:8082/artifactory/myapp-prod-local",
+  "packageType" : "Generic"
+}, {
+  "key" : "maven-central",
+  "description" : "",
+  "type" : "REMOTE",
+  "url" : "https://repo1.maven.org/maven2/",
+  "packageType" : "Maven"
+}, {
+  "key" : "myapp-all",
+  "description" : "",
+  "type" : "VIRTUAL",
+  "url" : "http://127.0.0.1:8082/artifactory/myapp-all",
+  "packageType" : "Maven"
+} ]

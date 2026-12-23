@@ -1,0 +1,27 @@
+name: Publish myapp
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Package and publish
+        env:
+          ART_URL: ${{ secrets.ART_URL }}
+          ART_USER: ${{ secrets.ART_USER }}
+          ART_PASSWORD: ${{ secrets.ART_PASSWORD }}
+        run: |
+          set -euo pipefail
+          [[ "$ART_URL" == https://* && -n "$ART_USER" && -n "$ART_PASSWORD" ]]
+          version="1.4.$GITHUB_RUN_NUMBER"
+          printf '%s\n' "$version" > myapp/VERSION
+          file="myapp-$version.tar.gz"
+          tar -czf "$file" -C myapp main.py VERSION
+          code=$(curl -sS -u "$ART_USER:$ART_PASSWORD" -T "$file" -o reply.json -w '%{http_code}' "${ART_URL%/}/myapp-local/myapp/$version/$file")
+          echo "HTTP $code"
+          test "$code" = 201

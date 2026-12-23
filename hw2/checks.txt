@@ -1,0 +1,6 @@
+developer PUT myapp-local/permission-check-9d494f5d.txt 201
+developer GET 200 DELETE 403 GET after DELETE 200
+[('myapp-dev-local', 'LOCAL'), ('myapp-local', 'LOCAL'), ('myapp-prod-local', 'LOCAL'), ('maven-central', 'REMOTE'), ('myapp-all', 'VIRTUAL')]
+maven-central/junit/junit/4.13.2/junit-4.13.2.jar GET 200 1.089s 384581 bytes
+maven-central/junit/junit/4.13.2/junit-4.13.2.jar GET 200 0.012s 384581 bytes
+myapp-all/junit/junit/4.13.2/junit-4.13.2.jar GET 200 0.019s 384581 bytes

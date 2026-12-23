@@ -1,0 +1,19 @@
+Published myapp-local/myapp/1.1.0/myapp-1.1.0.tar.gz (HTTP 201)
+{
+  "repo" : "myapp-local",
+  "path" : "/myapp/1.1.0/myapp-1.1.0.tar.gz",
+  "created" : "2026-12-22T07:12:24.039Z",
+  "createdBy" : "admin",
+  "downloadUri" : "http://127.0.0.1:8082/artifactory/myapp-local/myapp/1.1.0/myapp-1.1.0.tar.gz",
+  "mimeType" : "application/x-gzip",
+  "size" : "355",
+  "checksums" : {
+    "sha1" : "3b2367b738d776ef47fff013c74c0edb8258b47d",
+    "md5" : "dfc2955b5447d827f2392f0ac401ccc3",
+    "sha256" : "1cf4e803dfc5586f692505d426d4c72de989cbe283f7015629de5e9ea3948580"
+  },
+  "originalChecksums" : {
+    "sha256" : "1cf4e803dfc5586f692505d426d4c72de989cbe283f7015629de5e9ea3948580"
+  },
+  "uri" : "http://127.0.0.1:8082/artifactory/myapp-local/myapp/1.1.0/myapp-1.1.0.tar.gz"
+}

@@ -1,0 +1,4 @@
+total 8
+drwxr-xr-x@  3 anya  staff   96 Dec 22 10:11 .
+drwxr-xr-x@ 10 anya  staff  320 Dec 22 10:11 ..
+-rw-r--r--@  1 anya  staff  410 Dec 22 10:11 myapp-1.0.0.tar.gz

@@ -1,0 +1,18 @@
+{
+  "repo" : "myapp-local",
+  "path" : "/retention-demo/1.0.2/myapp-1.0.2.tar.gz",
+  "created" : "2026-12-22T07:12:23.457Z",
+  "createdBy" : "admin",
+  "downloadUri" : "http://127.0.0.1:8082/artifactory/myapp-local/retention-demo/1.0.2/myapp-1.0.2.tar.gz",
+  "mimeType" : "application/x-gzip",
+  "size" : "346",
+  "checksums" : {
+    "sha1" : "68d2bd3e60b081b99eb2fae2fc41c5179d94ab2d",
+    "md5" : "c36353fbb6ac887e1c49c4b1bc79821f",
+    "sha256" : "c353ed3b6a3b1de9b4f13be1fa224910419f2dfe47e10e8e342f9ad2fd1e987f"
+  },
+  "originalChecksums" : {
+    "sha256" : "c353ed3b6a3b1de9b4f13be1fa224910419f2dfe47e10e8e342f9ad2fd1e987f"
+  },
+  "uri" : "http://127.0.0.1:8082/artifactory/myapp-local/retention-demo/1.0.2/myapp-1.0.2.tar.gz"
+}

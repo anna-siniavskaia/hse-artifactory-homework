@@ -1,0 +1,20 @@
+Published myapp-local/myapp/1.3.0/myapp-1.3.0.tar.gz (HTTP 201)
+{
+  "repo" : "myapp-local",
+  "path" : "/myapp/1.3.0/myapp-1.3.0.tar.gz",
+  "created" : "2026-12-22T07:12:24.868Z",
+  "createdBy" : "admin",
+  "downloadUri" : "http://127.0.0.1:8082/artifactory/myapp-local/myapp/1.3.0/myapp-1.3.0.tar.gz",
+  "mimeType" : "application/x-gzip",
+  "size" : "347",
+  "checksums" : {
+    "sha1" : "1b6e23b18f4914de84a2c6969a025a39db364434",
+    "md5" : "508abdf45ff31a8e7f2322e38735fed8",
+    "sha256" : "4dd7b3cb1e9a94bd8749884cf325e3e216045488a1ca773ee1f27e24d190583b"
+  },
+  "originalChecksums" : {
+    "sha256" : "4dd7b3cb1e9a94bd8749884cf325e3e216045488a1ca773ee1f27e24d190583b"
+  },
+  "uri" : "http://127.0.0.1:8082/artifactory/myapp-local/myapp/1.3.0/myapp-1.3.0.tar.gz"
+}Deployed 1.3.0 (sha256 verified)
+В продуктиве версия 1.3.0
